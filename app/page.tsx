@@ -12,6 +12,7 @@ import madsOlsenPhoto from '../public/team/mads-olsen.png';
 import christianPhoto from '../public/team/christian.png';
 import dtuSkylabLogo from '../public/partners/dtu-skylab.png';
 import tuhLogo from '../public/partners/tuh.jpg';
+import mikrolegatLogo from '../public/partners/mikrolegat.png';
 
 const LINKEDIN = {
   company: 'https://www.linkedin.com/company/removi/',
@@ -532,6 +533,10 @@ const partners = [
   { name: 'TUH', description: 'Technical University Hospital', logo: tuhLogo },
 ];
 
+const supporters = [
+  { name: 'Mikrolegat', logo: mikrolegatLogo },
+];
+
 function Partners() {
   return (
     <section id="contact" className="scroll-mt-24 py-32 px-6 bg-white">
@@ -574,6 +579,23 @@ function Partners() {
                     <p className="font-semibold text-sm" style={{ color: '#334F73' }}>{partner.name}</p>
                     <p className="text-xs mt-0.5" style={{ color: '#334F73' }}>{partner.description}</p>
                   </div>
+                </div>
+              ))}
+            </div>
+
+            <p className="text-xs uppercase tracking-widest mt-14 mb-10 text-center" style={{ color: '#334F73' }}>Supported by</p>
+            <div className="flex flex-wrap justify-center items-center gap-6">
+              {supporters.map((supporter) => (
+                <div
+                  key={supporter.name}
+                  className="bg-white rounded-2xl px-8 py-5 flex items-center justify-center"
+                  style={{ boxShadow: '0 2px 12px rgba(51,79,115,0.10)', minWidth: '180px' }}
+                >
+                  <Image
+                    src={supporter.logo}
+                    alt={supporter.name}
+                    className="h-12 w-auto object-contain"
+                  />
                 </div>
               ))}
             </div>
