@@ -63,12 +63,7 @@ function Hero() {
           <h1 className="text-5xl md:text-7xl font-bold leading-tight tracking-tight" style={{ color: '#334F73' }}>
             The heart,<br />
             monitored{' '}
-            <span
-              className="px-2"
-              style={{ backgroundColor: '#4FCBA6', color: '#334F73', borderRadius: '0.2em', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone' }}
-            >
-              continuously.
-            </span>
+            <span style={{ color: '#4FCBA6' }}>continuously.</span>
           </h1>
         </AnimateIn>
         <AnimateIn direction="up" delay={200}>
